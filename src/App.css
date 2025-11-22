@@ -1,0 +1,26 @@
+#root {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.app-shell {
+  padding: 2rem;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 1.1rem;
+}
+
+.auth-wrapper {
+  width: 100%;
+  max-width: 420px;
+}
+
+.auth-container h2 {
+  margin-top: 0;
+  text-align: center;
+}
+
+.dashboard {
+  width: 100%;
+}
